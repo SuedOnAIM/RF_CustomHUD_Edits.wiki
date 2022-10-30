@@ -12,5 +12,8 @@ You will need the Unity 2020.3 Ravenfield modding tools installed first.
 
 Click on the green "Code" button then download zip
 ![customhud tutorial](https://user-images.githubusercontent.com/8041921/198894896-826614df-c40f-444a-97ae-12753b1c7ff7.png)
+then unpack the zip file and put it in your Unity assets folder
 
-then unpack the zip file and put it in your assets folder
+Next, download my version of the CustomHUD scripts/prefabs
+![customhud tutorial2](https://user-images.githubusercontent.com/8041921/198895802-9718d53c-d5e8-43d4-881b-273ee02db84e.png)
+![customhud tutorial3](https://user-images.githubusercontent.com/8041921/198895805-05a906c2-1384-427e-9047-34f3e2b441bf.png)
