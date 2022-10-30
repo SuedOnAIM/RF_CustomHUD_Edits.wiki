@@ -21,3 +21,5 @@ Next, download my version of the CustomHUD scripts/prefabs
 And import the unitypackage
 
 ![tut p3](https://user-images.githubusercontent.com/8041921/191632791-14b82be9-b5da-416f-8e39-9cf9e4bcba8b.png)
+
+[I recommend reading through RadioactiveJellyfish's wiki tutorial for the CustomHUD to get a general understanding of what everything does](https://github.com/RadioactiveJelly/ravenfield-custom-hud/wiki/Getting-Started)
