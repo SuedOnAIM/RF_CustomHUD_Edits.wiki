@@ -1,3 +1,5 @@
 ### Vehicle Health Bar
 uses a bar to display vehicle current health
-does not use the numerical display
+
+### Vehicle Name and Health
+displays vehicle name and current health value
