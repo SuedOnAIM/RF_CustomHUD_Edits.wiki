@@ -56,4 +56,6 @@ Just drag and drop the canvases into the hierarchy to set them up.
 If you want your HUD element to be on a specific part of the screen, you must set the Rect. Transform to that general location.
 In this example, I wanted the weapon HUD to be in the bottom right corner, so I set the Rect. Transform to bottom right.
 ![image](https://user-images.githubusercontent.com/8041921/198924676-8fd938fd-b7ce-4652-91c5-2889655d8721.png)
- 
+
+If you want to hide an element of the HUD, such as the Weapon HUD's semi/auto text, move it to be outside of the UI area (white border).
+![image](https://user-images.githubusercontent.com/8041921/198936038-b8ab27a9-02e8-4a17-8a4b-251e0c318466.png)
