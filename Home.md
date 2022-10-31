@@ -26,3 +26,27 @@ And import the unitypackage
 
 ### Actually Getting Started
 To begin, you will need to make an empty game object in your hierarchy.
+1. You can right click your hierarchy to see the menu.
+![image](https://user-images.githubusercontent.com/8041921/198921872-3467f37d-31b5-40d9-9569-8a8e31abaa24.png)
+
+2. Name it something you'll remember and easily find.
+
+3. Next, add a Scripted Behaviour component.
+
+4. Assign "CustomHUD_Main" to the source in your Scripted Behaviour. The script can be found in either Jelly's generic HUD scripts or in my HUD scripts folder.
+
+5. Now add a Data Container component.
+6. In the Strings parameter, set it to 2
+7. Make the first id "hudName" 
+8. Make the second id "hudVersion".
+Here you can type the name and version of your HUD mod for debugging purposes.
+![image](https://user-images.githubusercontent.com/8041921/198922293-42eb98b7-57f8-4b1c-b78c-38957dfe5297.png)
+
+9. Drag and drop your HUD game object into the project files window to turn it into a prefab (blue cube icon)
+![image](https://user-images.githubusercontent.com/8041921/198922677-85805553-72ee-4803-b75f-7bc6cf32a0ca.png)
+
+10. Click on your prefab in the project window.
+11. Then click on "Open Prefab" in the inspector window.
+![image](https://user-images.githubusercontent.com/8041921/198922847-67e606df-ad2a-4d79-815c-382326acb970.png)
+
+You are now ready to get started.
