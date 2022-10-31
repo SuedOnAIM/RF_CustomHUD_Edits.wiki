@@ -54,7 +54,6 @@ You are now ready to make a custom HUD.
 Just drag and drop the canvases into the hierarchy to set them up.
 
 If you want your HUD element to be on a specific part of the screen, you must set the Rect. Transform to that general location.
-
 In this example, I wanted the weapon HUD to be in the bottom right corner, so I set the Rect. Transform to bottom right.
 ![image](https://user-images.githubusercontent.com/8041921/198924676-8fd938fd-b7ce-4652-91c5-2889655d8721.png)
  
