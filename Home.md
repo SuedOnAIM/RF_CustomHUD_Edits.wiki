@@ -63,3 +63,13 @@ If you want to hide an element of the HUD, such as the Weapon HUD's semi/auto te
 
 Your HUD's hierarchy is important to keep in mind. Game objects lower in the hierarchy or children of game objects will display on top of other elements.
 For example, if you have some text for your HUD and want a background image underneath it, your text must be lower or made a child of the background object.
+![image](https://user-images.githubusercontent.com/8041921/199067244-5dc1b8a7-0d9e-48ff-8bff-56e6c7e80567.png)
+![image](https://user-images.githubusercontent.com/8041921/199067340-275dc148-7e74-48ed-8c4b-4e9c630301ae.png)
+
+
+If your HUD elements overlay the vanilla game's UI, such as the chat and kill feed showing over the weapon loadout menu here, 
+![image](https://user-images.githubusercontent.com/8041921/199065834-c60dbf16-c14e-4903-9eef-ae391127368b.png)
+
+you can fix the issue by changing the sort order to be lower than 11.
+![image](https://user-images.githubusercontent.com/8041921/199066231-2b5048d7-563d-4035-a82e-1a696deba992.png)
+![image](https://user-images.githubusercontent.com/8041921/199066420-eb65d778-4fcd-4855-b11a-3694d82f2945.png)
