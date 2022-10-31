@@ -39,6 +39,7 @@ To begin, you will need to make an empty game object in your hierarchy.
 6. In the Strings parameter, set it to 2
 7. Make the first id "hudName" 
 8. Make the second id "hudVersion".
+
 Here you can type the name and version of your HUD mod for debugging purposes.
 ![image](https://user-images.githubusercontent.com/8041921/198922293-42eb98b7-57f8-4b1c-b78c-38957dfe5297.png)
 
