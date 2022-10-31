@@ -62,3 +62,4 @@ If you want to hide an element of the HUD, such as the Weapon HUD's semi/auto te
 ![image](https://user-images.githubusercontent.com/8041921/198936038-b8ab27a9-02e8-4a17-8a4b-251e0c318466.png)
 
 Your HUD's hierarchy is important to keep in mind. Game objects lower in the hierarchy or children of game objects will display on top of other elements.
+For example, if you have some text for your HUD and want a background image underneath it, your text must be lower or made a child of the background object.
