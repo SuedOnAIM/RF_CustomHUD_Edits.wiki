@@ -50,6 +50,7 @@ Here you can type the name and version of your HUD mod for debugging purposes.
 11. Then click on "Open Prefab" in the inspector window.
 ![image](https://user-images.githubusercontent.com/8041921/198922847-67e606df-ad2a-4d79-815c-382326acb970.png)
 
+### Important HUD information I couldn't fit anywhere else
 You are now ready to make a custom HUD.
 Just drag and drop the canvases into the hierarchy to set them up.
 
