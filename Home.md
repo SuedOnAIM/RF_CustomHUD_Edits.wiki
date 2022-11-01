@@ -50,7 +50,7 @@ Here you can type the name and version of your HUD mod for debugging purposes.
 11. Then click on "Open Prefab" in the inspector window.
 ![image](https://user-images.githubusercontent.com/8041921/198922847-67e606df-ad2a-4d79-815c-382326acb970.png)
 
-### Important HUD information I couldn't fit anywhere else
+### Advice and Troubleshooting
 You are now ready to make a custom HUD.
 Just drag and drop the canvases into the hierarchy to set them up.
 
@@ -73,3 +73,11 @@ If your HUD elements overlay the vanilla game's UI, such as the chat and kill fe
 you can fix the issue by changing the sort order to be lower than 11.
 ![image](https://user-images.githubusercontent.com/8041921/199066231-2b5048d7-563d-4035-a82e-1a696deba992.png)
 ![image](https://user-images.githubusercontent.com/8041921/199066420-eb65d778-4fcd-4855-b11a-3694d82f2945.png)
+
+To convert an image into a sprite, select your image from the project window. Then click on texture type to convert it into a sprite. Open the "Advanced" tab and generate mip maps too.
+![image](https://user-images.githubusercontent.com/8041921/199211044-c396733e-ce15-4f1a-8ef4-7d5ce57fbac9.png)
+
+Mip maps preserve a sprite's look when the sprite is scaled down
+![image](https://user-images.githubusercontent.com/8041921/199211732-f79c1a3e-6eda-42b6-be56-880e16503b62.png)
+
+### Exporting your HUD
