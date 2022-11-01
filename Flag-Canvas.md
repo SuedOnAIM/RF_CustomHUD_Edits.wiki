@@ -11,7 +11,7 @@ If you want to change the team color, you must enter the hexadecimal code in the
 
 ### Flag
 Flag is the flag icon that will display which team owns the current flag. The original flag image must be white to support team colors.
-![image](https://user-images.githubusercontent.com/8041921/199283344-e2044ee9-ae26-4153-8cc6-6786ed480e10.png)
+![image](https://user-images.githubusercontent.com/8041921/199293212-5acf65e6-195c-49dc-b015-3d3c8f08c81e.png)
 
 ### Name
 Name is the name of the current capture point. It does not have team color support and will be whatever color you assign it.   
@@ -21,6 +21,11 @@ Text is currently unused and can stay disabled.
 FlagBG is a background sprite I used for the Battlefield 3 HUD. You can enable it if you want a background for the capture point name.   
 I assigned a material to the background that makes it look like a glow. The material will need to be removed if you don't want this effect.
 ![gif](https://thumbs.gfycat.com/RightForcefulAurochs-size_restricted.gif)  
+
+### Fill
+Fill displays the flag's capture progress. In the prefab, it is the blue, smaller circle circle.  
+You can change how the sprite is filled by adjusting the fill settings. Make sure the image type is set to "filled" to work.
+![image](https://user-images.githubusercontent.com/8041921/199295273-193311f6-d4cd-447b-a1e9-8719dd63e2cd.png)
 
 ### Mutator Configuration
 Flag indicator elements do not need a configuration.
