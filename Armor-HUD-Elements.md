@@ -1,10 +1,14 @@
 Compatibility feature for Player Armor 
 
 Has two prefabs:
--Armor Bar (bar that tracks your current armor)
+
+### Armor Bar (bar that tracks your current armor)
 ![image](https://user-images.githubusercontent.com/8041921/199237642-4abe6101-1752-4774-9d28-632ca0985259.png)
 You must set the Fill Amount to zero or else the armor bar will always display when the player does not use the Player Armor mutator.
 
--Armor Canvas Group
+### Armor Canvas Group
 ![image](https://user-images.githubusercontent.com/8041921/199238100-6571a9d3-98c6-4995-afa5-31815ca726d7.png)
 The canvas group hides the other armor HUD elements when Player Armor mutator is not detected. Armor number displays your current armor health. Plate count displays how many armor plates you currently have.
+
+### Mutator Configuration
+Armor HUD elements do not need a configuration.
