@@ -1,5 +1,7 @@
 Compatibility feature for Player Armor  
-Has two prefabs:
+**NOTE**  
+The armor compatible elements do not have a canvas of their own. They must be put inside a canvas to render.  
+I would recommend including the armor elements inside your health canvas.
 
 ### Armor Bar 
 ![image](https://user-images.githubusercontent.com/8041921/199237642-4abe6101-1752-4774-9d28-632ca0985259.png)
