@@ -1,4 +1,4 @@
-### What is balance
+### What is Balance
 Balance is a hidden stat in Ravenfield.   
 All actors (players/bots) have 100 balance by default. When balance reaches zero, the actor falls over.
 
