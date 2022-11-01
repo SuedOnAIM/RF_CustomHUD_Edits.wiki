@@ -1,8 +1,9 @@
 Compatibility feature for Player Armor  
 Has two prefabs:
 
-### Armor Bar (bar that tracks your current armor)
+### Armor Bar 
 ![image](https://user-images.githubusercontent.com/8041921/199237642-4abe6101-1752-4774-9d28-632ca0985259.png)
+This is a bar that fills to track your current armor health.
 You must set the Fill Amount to zero or else the armor bar will always display when the player does not use the Player Armor mutator.
 
 ### Armor Canvas Group
