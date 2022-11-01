@@ -27,5 +27,7 @@ Fill displays the flag's capture progress. In the prefab, it is the blue, smalle
 You can change how the sprite is filled by adjusting the fill settings. Make sure the image type is set to "filled" to work.
 ![image](https://user-images.githubusercontent.com/8041921/199295273-193311f6-d4cd-447b-a1e9-8719dd63e2cd.png)
 
+Flag Outer is just a sprite of a circle. I made it for aesthetic purposes.
+
 ### Mutator Configuration
 Flag indicator elements do not need a configuration.
