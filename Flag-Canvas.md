@@ -20,7 +20,7 @@ Text is currently unused and can stay disabled.
 
 FlagBG is a background sprite I used for the Battlefield 3 HUD. You can enable it if you want a background for the capture point name.   
 I assigned a material to the background that makes it look like a glow. The material will need to be removed if you don't want this effect.
-![gif example](https://gfycat.com/rightforcefulaurochs.gif)  
+![gif](https://gfycat.com/rightforcefulaurochs.gif)  
 
 ### Mutator Configuration
 Flag indicator elements do not need a configuration.
