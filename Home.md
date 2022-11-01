@@ -80,4 +80,6 @@ To convert an image into a sprite, select your image from the project window. Th
 Mip maps preserve a sprite's look when the sprite is scaled down
 ![image](https://user-images.githubusercontent.com/8041921/199211732-f79c1a3e-6eda-42b6-be56-880e16503b62.png)
 
+### Previewing your HUD
+
 ### Exporting your HUD
