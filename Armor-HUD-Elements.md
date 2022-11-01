@@ -1,5 +1,4 @@
-Compatibility feature for Player Armor 
-
+Compatibility feature for Player Armor  
 Has two prefabs:
 
 ### Armor Bar (bar that tracks your current armor)
