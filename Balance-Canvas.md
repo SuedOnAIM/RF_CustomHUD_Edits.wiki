@@ -1,9 +1,16 @@
+### What is balance
+Balance is a hidden stat in Ravenfield.   
+All actors (players/bots) have 100 balance by default. When balance reaches zero, the actor falls over.
+
 ### Balance Bar
-![image](https://user-images.githubusercontent.com/8041921/199240556-f3ab57d3-a63e-420d-b930-05b2e653d9b5.png)
-
-hidden stat in ravenfield
-only has balance bar to represent current player balance
-
-modder can learn to make it display a number by looking at health number script instead
+![image](https://user-images.githubusercontent.com/8041921/199267592-484bca0d-927a-4377-a2f8-ba6260ee60fd.png)  
+The BalanceHUD has 4 game objects to it:   
+* BalanceBG is the black background. It can be altered/removed.
+* Red BG is the background color behind the balance health bar. It appears when your balance lowers. It can be altered/removed. Red BG should be the same size as Balance
+* RedFlash is a warning color that appears when your balance is below half. It flashes by raising/lowering it's own transparency. Must edit CustomHUD_BalanceBar.lua to remove RedFlash. Color can be changed without editing the script. RedFlash should be the same size as Balance.
+* Balance is the blue bar and displays your current balance health. Color can be changed without editing the script. 
 
 ### Mutator Configuration
+![image](https://user-images.githubusercontent.com/8041921/199273661-36f77b5b-4856-4084-aa70-7a17213ee785.png)
+Configuration requires:  
+Bool id: balanceBarVisibility
