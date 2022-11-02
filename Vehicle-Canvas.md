@@ -7,8 +7,13 @@ Has three game objects to it:
 * Health is the orange bar and displays your current vehicle health. Color can be changed without editing the script. 
 
 ### Vehicle Name and Health
-displays vehicle name and current health value
+![image](https://user-images.githubusercontent.com/8041921/199389369-034db83a-d431-4258-afcd-964e3771ae99.png)     
+The VehicleHUD is made of two text objects.   
+* VehicleName displays the name of the current vehicle.
+* VehicleHealth displays the current health of the current vehicle out of 100. At full health, the number will display 100.   
 
+If you want the VehicleHealth to display the actual current health, you will need to edit the CustomHUD_Vehicle.lua script.    
+![image](https://user-images.githubusercontent.com/8041921/199389978-a3036278-d1bc-4932-8785-49fa5865599d.png)
 
 ### Mutator Configuration
 Configuration requires:
