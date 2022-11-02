@@ -20,6 +20,6 @@ The NumericalHealth object houses the script to display the current player healt
 CurrentHealth is a text object.
 
 ### Mutator Configuration
-![image](https://user-images.githubusercontent.com/8041921/199326348-a93dcefe-1174-4aae-92f0-0436095d6bf7.png)
+![image](https://user-images.githubusercontent.com/8041921/199376266-2318d1ab-995b-4588-b726-91ea655fb4ed.png)    
 Configuration requires:  
 Bool id: healthBarVisibility
