@@ -6,5 +6,6 @@ Always displays as
 when the player has a squad.
 
 ### Mutator Configuration
-![image](https://user-images.githubusercontent.com/8041921/199376102-ea5ecff4-ad1d-4c28-9856-13bef392ba07.png)
+![image](https://user-images.githubusercontent.com/8041921/199376102-ea5ecff4-ad1d-4c28-9856-13bef392ba07.png)      
+Configuration requires:         
 Bool id: squadTextVisibility
