@@ -11,6 +11,6 @@ The BalanceHUD has 4 game objects to it:
 * Balance is the blue bar and displays your current balance health. Color can be changed without editing the script. 
 
 ### Mutator Configuration
-![image](https://user-images.githubusercontent.com/8041921/199273661-36f77b5b-4856-4084-aa70-7a17213ee785.png)
+![image](https://user-images.githubusercontent.com/8041921/199376201-02444220-b3c4-4814-a392-2369e8ef9cd0.png)
 Configuration requires:  
 Bool id: balanceBarVisibility
