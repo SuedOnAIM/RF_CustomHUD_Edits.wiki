@@ -18,5 +18,5 @@ If you want the VehicleHealth to display the actual current health, you will nee
 ### Mutator Configuration
 ![image](https://user-images.githubusercontent.com/8041921/199393084-599202a3-43a7-4249-8a2c-3b3e922d1a7b.png)
 
-Configuration requires:
+Configuration requires:     
 Bool id: vehicleHUDVisibility
