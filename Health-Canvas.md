@@ -2,7 +2,7 @@
 ![image](https://user-images.githubusercontent.com/8041921/199326732-fbb3e90a-b021-47d9-8a45-3e43841b50d4.png)
 The HealthBarHUD has 5 game objects to it:   
 * HealthBG is the black background. It can be altered/removed.
-* Red BG is the background color behind the player health bar. It appears when your health lowers. It can be altered/removed. Red BG should be the same size as Health
+* Red BG is the background color behind the player health bar. It appears when your health lowers. It can be altered/removed. Red BG should be the same size as Health.
 * RedFlash is a warning color that appears when your health is below half. It flashes by raising/lowering it's own transparency. Must edit CustomHUD_HealthBar.lua to remove RedFlash. Color can be changed without editing the script. RedFlash should be the same size as Health.
 * Health is the blue bar and displays your current player health. Color can be changed without editing the script. 
 * Overheal is a compatibility feature from [Enhanced Health System](https://steamcommunity.com/sharedfiles/filedetails/?id=2535267658). When your current health is over 100, the Overheal bar will fill and overlay the health bar. Overheal's fill needs to be set to 0 for it to be compatible.
