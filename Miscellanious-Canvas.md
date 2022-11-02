@@ -32,9 +32,9 @@ If you want to add your own lines, you can add them in the SudoChatFeed.lua scri
 ### Mutator Configuration
 ![image](https://user-images.githubusercontent.com/8041921/199375055-f5f57506-1ace-4604-b66b-c33efdf23a02.png)
 Configuration requires:
-Bool id: feedEnabled
-Bool id: displayKills
-Bool id: showCapturePointUpdates
-String id: blueTeamName
-String id: redTeamName
-String id: displayName
+Bool id: feedEnabled   
+Bool id: displayKills   
+Bool id: showCapturePointUpdates   
+String id: blueTeamName   
+String id: redTeamName   
+String id: displayName    
